@@ -1,0 +1,32 @@
+{
+    "package_name": "Toolbox",
+    "id": "com.fedetrillo.toolbox",
+    "title": "Toolbox",
+    "name": "Toolbox",
+    "version": "1.0.0",
+    "manufacturer": "Fede Trillo",
+    "contact": "fedetrillo@gmail.com",
+    "description": [
+        "A small floating bar with a button for every Add On you have installed, from any maker: one click opens it, a second click closes its window. ",
+        "Folders like sub-bars (MIDI, Recording, Editing, Mixing…) that you rename and rearrange, horizontal or vertical, three sizes, their own icons, and it folds away to just its icon. ",
+        "Dark and grey themes, 7 languages."
+    ],
+    "categories": [
+        "Workflow",
+        "Utility"
+    ],
+    "icon": "icon.png",
+    "sdk_version": "3.1.2",
+    "min_luna_version": "3.1.2",
+    "engines": [
+        "luna"
+    ],
+    "html": "index.html",
+    "target": "window",
+    "floating": true,
+    "show_with_session": false,
+    "width": 560,
+    "height": 96,
+    "min_width": 64,
+    "min_height": 64
+}
