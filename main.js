@@ -4,7 +4,7 @@
 
 (() => {
   const $ = (id) => document.getElementById(id);
-  const VERSION = '1.0.0';
+  const VERSION = '1.0.1';
   const MY_ID = 'com.fedetrillo.toolbox';
   const KEY = 'com.fedetrillo.toolbox.';
   const store = {
@@ -114,6 +114,8 @@
       w = Math.min(w, (screen.availWidth || 1400) - 80);
     }
     w = Math.max(64, w); h = Math.max(64, h);
+    // On Windows LUNA's window size includes the title bar and frame, so ask for that much more.
+    if (/^Win/i.test(navigator.platform || '')) { w += 16; h += 39; }
     try { await inst.resize(w, h); note('fit', { w, h }); } catch (e) { note('fit failed', { e: errText(e) }); }
   }
   $('logo').onclick = () => { prefs.folded = !prefs.folded; savePrefs(); orient(); paintTiles(); fitSoon(); };
@@ -490,7 +492,7 @@
     const text = JSON.stringify({ version: VERSION, prefs, blessed: luna?.gui.blessedFolders?.value ?? null, ask: foldersToAsk(),
       addOns: addOns.map((a) => ({ id: idOf(a), name: nameOf(a), from: a.installedFrom?.value, targets: a.targets?.value, open: isOpen(a), pages: a.instances?.items?.length ?? 0, unload: a.unloadOnClose?.value, icon: a.icon?.value || '', iconOk: !!icons.get(a.icon?.value || '') })),
       log: log.slice(-40) }, null, 2);
-    try { await navigator.clipboard.writeText(text); say('report', {}, 'ok', 3000); } catch { console.log(text); }
+    try { if (await AddOnCopy(text)) say('report', {}, 'ok', 5000); } catch { console.log(text); }
   };
 
   paintStatic();

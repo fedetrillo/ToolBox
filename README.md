@@ -1,7 +1,8 @@
 # Toolbox for LUNA
 
-A small floating bar with a button for every Add On you have installed in LUNA, from any maker.
-One click opens it, without going through the Add Ons menu.
+A floating bar with a button for every Add On you have installed, from any maker: one click
+opens it, a second click closes it. Folders like sub-bars (MIDI, Editing, Mixing…) you rename
+and rearrange, horizontal or vertical, and it folds away to just its icon.
 
 ![Toolbox](docs/screenshot-dark.png)
 

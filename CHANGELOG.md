@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.1 — 2026-11-26
+
+- **Fixed on Windows:** LUNA on Windows counts the title bar and frame in the window size, so the bar was cut at the bottom and right. Toolbox now asks for that much more room on Windows.
+- **Report copy:** Alt-click on the version now always says in the status bar that the report was copied. Where the system clipboard is blocked (seen on some Windows set-ups) it uses a fallback, and if that fails too it shows the report selected so you can copy it by hand.
+
 ## 1.0.0 — 2026-11-25
 
 - First release: a floating bar with a button for every installed Add On, from any maker; one
