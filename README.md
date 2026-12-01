@@ -4,7 +4,9 @@ A floating bar with a button for every Add On you have installed, from any maker
 opens it, a second click closes it. Folders like sub-bars (MIDI, Editing, Mixing…) you rename
 and rearrange, horizontal or vertical, and it folds away to just its icon.
 
-![Toolbox](docs/screenshot-dark.png)
+<p>
+  <img src="docs/screenshot.png" alt="Toolbox" width="900">
+</p>
 
 ## Getting started
 

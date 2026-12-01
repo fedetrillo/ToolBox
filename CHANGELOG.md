@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.1.0 — 2026-11-30
+
+- **New icon,** clearer about what the Add On does.
+- **Solid colours:** the accent colour is now one flat colour, without gradients.
+- When LUNA closes the window or quits, the Add On now closes its connection to LUNA and stops, instead of staying behind.
+- **Memory:** closing the window now unloads the Add On, so LUNA gets its memory back; it opens fresh next time.
+- The guide's buttons no longer spill out of their box in some languages.
+
 ## 1.0.1 — 2026-11-26
 
 - **Fixed on Windows:** LUNA on Windows counts the title bar and frame in the window size, so the bar was cut at the bottom and right. Toolbox now asks for that much more room on Windows.

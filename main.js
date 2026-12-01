@@ -4,7 +4,7 @@
 
 (() => {
   const $ = (id) => document.getElementById(id);
-  const VERSION = '1.0.1';
+  const VERSION = '1.1.0';
   const MY_ID = 'com.fedetrillo.toolbox';
   const KEY = 'com.fedetrillo.toolbox.';
   const store = {
@@ -139,7 +139,7 @@
     if (url) { const img = el('img'); img.src = url; img.alt = ''; img.draggable = false; f.append(img); }
     else {
       const h = hue(idOf(a));
-      f.style.background = `linear-gradient(135deg, hsl(${h} 62% 56%), hsl(${(h + 35) % 360} 64% 40%))`;
+      f.style.background = `hsl(${h} 62% 52%)`;
       f.textContent = initials(nameOf(a));
     }
     return f;
@@ -211,7 +211,7 @@
       const m = el('div', 'mf');
       const url = icons.get(a.icon?.value || '');
       if (url) { const img = el('img'); img.src = url; img.alt = ''; img.draggable = false; m.append(img); }
-      else { const h = hue(idOf(a)); m.style.background = `linear-gradient(135deg, hsl(${h} 62% 56%), hsl(${(h + 35) % 360} 64% 40%))`; m.textContent = initials(nameOf(a))[0]; }
+      else { const h = hue(idOf(a)); m.style.background = `hsl(${h} 62% 52%)`; m.textContent = initials(nameOf(a))[0]; }
       f.append(m);
     }
     return f;

@@ -1,10 +1,13 @@
 {
   "name": "toolbox",
   "private": true,
-  "version": "1.0.1",
+  "version": "1.1.0",
   "type": "module",
   "description": "Toolbox, a LUNA Add On by Fede Trillo",
-  "scripts": { "serve": "ua-builder serve", "pack": "ua-builder pack" },
+  "scripts": {
+    "serve": "ua-builder serve",
+    "pack": "ua-builder pack"
+  },
   "author": "Fede Trillo <fedetrillo@gmail.com>",
   "license": "SEE LICENSE IN LICENSE"
 }
